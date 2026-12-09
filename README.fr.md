@@ -3,8 +3,7 @@
 # Foundation Logger Client
 
 Client bureautique Python + PySide6 pour consulter et contrôler les logs des
-applications Foundation. Le premier cas d'utilisation cible l'application
-template Sample.
+applications du [framework Foundation](https://github.com/pierre-quelin/Foundation). Le premier cas d'utilisation cible l'application template [Sample](https://github.com/pierre-quelin/Sample).
 
 ## Installation et lancement
 

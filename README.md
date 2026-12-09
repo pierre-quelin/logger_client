@@ -3,8 +3,8 @@
 # Foundation Logger Client
 
 A Python + PySide6 desktop client for viewing and controlling logs from
-Foundation applications. The initial target is Foundation's Sample template
-application.
+the [Foundation framework](https://github.com/pierre-quelin/Foundation).
+The initial target is Foundation's [Sample](https://github.com/pierre-quelin/Sample) template application.
 
 ## Installation and launch
 
