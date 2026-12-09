@@ -1,5 +1,10 @@
 .venv/
 __pycache__/
 *.py[cod]
+build/
+dist/
+release/
 *.egg-info/
+*.spec
 .pytest_cache/
+
