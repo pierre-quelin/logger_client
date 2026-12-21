@@ -51,7 +51,7 @@ class NetworkConnectionTests(unittest.TestCase):
         # Split in the middle of a multi-byte UTF-8 character across a socket.timeout (>0.1s)
         split_idx = raw_frame.index(b"\xc3\xa9") + 1
         with server._lock:
-            client_sock = server._trace_clients[0]
+            client_sock = next(iter(server._trace_clients))
             client_sock.sendall(raw_frame[:split_idx])
 
         time.sleep(0.25)
