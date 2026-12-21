@@ -67,8 +67,6 @@ class LoggerConnection(QThread):
             decoder = LineDecoder()
             while not self._stop_requested.is_set():
                 self._process_commands(command_channel)
-                for line in decoder.finish():
-                    self.trace_received.emit(line)
                 try:
                     data = trace_socket.recv(65536)
                 except socket.timeout:
